@@ -1,24 +1,24 @@
-# Student Management System in Pure JavaScript — Starter
+# Student Management System in Pure JavaScript
 
-This branch is the clean starting point for Phase 01.
+## Features
+- student CRUD;
+- email duplicate prevention;
+- search;
+- course registration;
+- score recording;
+- average ranking;
+- summary reporting;
+- JSON persistence;
+- asynchronous file operations;
+- modular architecture;
+- automated tests.
 
-## Goal
+## Run
+```bash
+npm start
+```
 
-Build the **Student Management System in Pure JavaScript** using only the concepts introduced in this phase.
-
-## Start here
-
-1. Read the repository roadmap.
-2. Review the acceptance criteria in `assessment/`.
-3. Follow the phase lesson tags in order.
-4. Keep commits focused.
-5. Run the required checks before every milestone.
-
-## Required evidence
-
-- working implementation;
-- tests or validation evidence;
-- setup instructions;
-- screenshots where appropriate;
-- known limitations;
-- final case study and release notes.
+## Test
+```bash
+npm test
+```

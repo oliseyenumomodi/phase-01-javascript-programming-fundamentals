@@ -1,6 +1,6 @@
 {
-  "name": "phase-1-student-management-system-starter",
-  "version": "0.1.0",
+  "name": "phase-1-student-management-system",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
   "scripts": {
